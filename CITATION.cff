@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint if you use these results."
+type: software
+title: "Prescribing which powers of a polynomial have nonnegative coefficients"
+authors:
+  - name: "Tyler"
+version: "1.0.0"
+preferred-citation:
+  type: unpublished
+  authors:
+    - name: "Tyler"
+  title: "Prescribing which powers of a polynomial have nonnegative coefficients"
+  year: 2026
+  month: 12
+  notes: "Preprint with accompanying Lean 4 formalization."

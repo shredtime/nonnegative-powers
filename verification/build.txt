@@ -1,0 +1,71 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Lean GateLean/Defs.lean 11b3c3bd0c665c140b3f8f048b457dc025a1dd3ca5f7b3deb366195befabe798
+Lean GateLean/Order.lean 944970ac624d71960a0038cde90e4add31d9feb0140152ab170c5dbce64ce5ab
+Lean GateLean/Pure.lean a7602e2424cd7a64f51882c272bcbf5d5b921617e3b1e22649f57906dcb22237
+Lean GateLean/Cancel.lean 598ccc4e52110a90156d5759107f0851f692ac1b6f42d40df68bf8547c580ebf
+Lean GateLean/Weights.lean 2e26eb0b084a23058ddf06ffdb9fb52367dabbf44f4dcca1bdfc4410ae08dd35
+Lean GateLean/Mass.lean a2b501b334bb1c7f2d19d55460975718de24a4c1ca40194d82c2f46b28ee2889
+Lean GateLean/Support.lean 0eed75b0cdf8b302bb134647ee206c10861bcbea4c36c71daa75e5b55395a0a4
+Lean GateLean/GapScalar.lean 0254446ad3a9e28bb2bf8fd876de9530c942c4f061119f1f66257adaf3791347
+Lean GateLean/Gap.lean 84acc97d4d47e18dd37446c7ea8016da78fc893f3f14380cd6c57a832274dffa
+Lean GateLean/Degree.lean ed75fa8a5ad83926d630824b52034b91d5095058fa0fcc14edba9084051fec24
+Lean GateLean/MixSum.lean 1eac008014c386eafe5116e5de1ef4bcef69a35b425a9bdec6bc52850821c81a
+Lean GateLean/Mixed.lean ec224cb60478574154af9f377c5f28e1104d6c55afc6b0ad9f3589b11cf23be6
+Lean GateLean/Pass.lean 8d8fc6613c9496587e0b6c9d37255405a17f395586db00e21ab62e33d9144e30
+Lean GateLean/Universality.lean 391208dedd7e0adf700cb9f1d87e7ba8831cdfd0679b22672f37a1fb3912952f
+Lean GateLean/SemanticAudit.lean f77b52c5d58263e1f0446b515c8997181c194a377ab89d26cbfd9e8b2512d6c8
+Lean GateLean.lean 664f5f87d23333bd12560ba436ffeb6e495b4988ae7ea9503ebd179843e5b30b
+def GateLean.wt : (ℕ → Prop) → ℕ → ℕ → ℤ :=
+fun S F a => if a = 1 then 4 * GateLean.e F else if GateLean.heavy S F a then 2 ^ (20 * F + 4 - 2 * (a - 1)) else 1
+def GateLean.A : (ℕ → Prop) → ℕ → Polynomial ℤ :=
+fun S F => ∑ a ∈ Finset.range (GateLean.d F), Polynomial.C (GateLean.wt S F a) * Polynomial.X ^ a
+def GateLean.P : ℕ → Polynomial ℤ :=
+fun n => (1 + Polynomial.X) ^ (3 * n)
+def GateLean.R : ℕ → Polynomial ℤ :=
+fun n => Polynomial.C (4 ^ n) * Polynomial.X ^ n * (1 - Polynomial.X) ^ n
+def GateLean.T : (ℕ → Prop) → ℕ → Polynomial ℤ :=
+fun S F => GateLean.A S F * (Polynomial.expand ℤ (GateLean.d F)) (GateLean.P (GateLean.N F))
+def GateLean.U : ℕ → Polynomial ℤ :=
+fun F =>
+  Polynomial.C (GateLean.e F) * Polynomial.X ^ 2 * (Polynomial.expand ℤ (GateLean.d F)) (GateLean.R (GateLean.N F))
+def GateLean.B : (ℕ → Prop) → ℕ → Polynomial ℤ :=
+fun S F => GateLean.T S F + GateLean.U F
+GateLean.universal_positive_powers (S : ℕ → Prop) (hz : ¬S 0) (ha : ∀ (i j : ℕ), S i → S j → S (i + j))
+  (hc : ∃ b, ∀ (n : ℕ), b < n → S n) :
+  ∃ p,
+    p.Monic ∧
+      0 < p.natDegree ∧
+        p.coeff 0 = 1 ∧
+          (∀ (n : ℕ), (0 < n ∧ ∀ (k : ℕ), 0 ≤ (p ^ n).coeff k) ↔ S n) ∧
+            ∀ (n : ℕ), S n → ∀ k ≤ n * p.natDegree, 0 < (p ^ n).coeff k
+GateLean.shifted_positive_powers (S : ℕ → Prop) (F : ℕ) (hz : ¬S 0) (ha : ∀ (i j : ℕ), S i → S j → S (i + j))
+  (hp : 0 < F) (hg : ¬S F) (hc : ∀ (n : ℕ), F < n → S n) :
+  (GateLean.B S F).Monic ∧
+    0 < (GateLean.B S F).natDegree ∧
+      (GateLean.B S F).coeff 0 = 1 ∧
+        (GateLean.B S F).natDegree = 10 * F * (300 * F + 1) - 1 ∧
+          (∀ (k : ℕ), |(GateLean.B S F).coeff k| ≤ 5 * 2 ^ (320 * F)) ∧
+            (∀ (n : ℕ), (0 < n ∧ ∀ (k : ℕ), 0 ≤ (GateLean.B S F ^ n).coeff k) ↔ S n) ∧
+              (∀ (n : ℕ), S n → ∀ k ≤ n * (GateLean.B S F).natDegree, 0 < (GateLean.B S F ^ n).coeff k) ∧
+                ∀ (r : ℕ),
+                  0 < r →
+                    ¬S r →
+                      2 * r + 10 * F * (150 * F * r + 1) ≤ r * (GateLean.B S F).natDegree ∧
+                        (GateLean.B S F ^ r).coeff (2 * r + 10 * F * (150 * F * r + 1)) < 0
+GateLean.full_gate (S : ℕ → Prop) (hz : ¬S 0) (ha : GateLean.AdditiveGate S) (h1 : S 1) :
+  GateLean.Represents S (1 + Polynomial.X)
+'GateLean.universality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateLean.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateLean.universal_positive_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateLean.shifted_positive_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateLean.explicit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateLean.full_gate' depends on axioms: [propext, Classical.choice, Quot.sound]

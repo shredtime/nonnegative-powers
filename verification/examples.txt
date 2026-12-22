@@ -1,0 +1,9 @@
+Quartic passes exactly at 2 and all exponents >= 4 by additivity.
+Quintic square and cube both have minimum coefficient 1.
+gaps=[]  degree=1  coefficients checked=2
+gaps=[1]  degree=3009  coefficients checked=18057
+gaps=[1, 2]  degree=12019  coefficients checked=180290
+gaps=[1, 3]  degree=27029  coefficients checked=756819
+gaps=[1, 2, 3]  degree=27029  coefficients checked=756819
+F=r=5  first carry present  negative at x^187560
+PASS

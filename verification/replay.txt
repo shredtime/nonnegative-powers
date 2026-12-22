@@ -1,0 +1,37 @@
+Joint replay from public imports | one logical processor
+BASE public imports, 3276 modules, no local modules
+MODULE GateLean.Defs parts=1 declarations=51
+MODULE GateLean.Order parts=1 declarations=19
+MODULE GateLean.Pure parts=1 declarations=24
+REPEAT identical theorem GateLean.P.eq_1 in GateLean.Pure
+MODULE GateLean.Cancel parts=1 declarations=5
+MODULE GateLean.Weights parts=1 declarations=23
+MODULE GateLean.Mass parts=1 declarations=34
+MODULE GateLean.Support parts=1 declarations=9
+MODULE GateLean.GapScalar parts=1 declarations=9
+MODULE GateLean.Gap parts=1 declarations=13
+MODULE GateLean.Degree parts=1 declarations=35
+REPEAT identical theorem GateLean.T.eq_1 in GateLean.Degree
+REPEAT identical theorem GateLean.heavy.eq_1 in GateLean.Degree
+REPEAT identical theorem GateLean.R.eq_1 in GateLean.Degree
+REPEAT identical theorem GateLean.P.eq_1 in GateLean.Degree
+REPEAT identical theorem GateLean.U.eq_1 in GateLean.Degree
+MODULE GateLean.MixSum parts=1 declarations=9
+MODULE GateLean.Mixed parts=1 declarations=9
+MODULE GateLean.Pass parts=1 declarations=13
+REPEAT identical theorem GateLean.T.eq_1 in GateLean.Pass
+REPEAT identical theorem GateLean.U.eq_1 in GateLean.Pass
+MODULE GateLean.Universality parts=1 declarations=19
+MODULE GateLean.SemanticAudit parts=1 declarations=2
+MODULE GateLean parts=1 declarations=0
+REPLAY accepted modules=16 declarations=266 theorems=242
+CLOSURE LOGICAL total=9366 local=266 axioms=[Classical.choice, Quot.sound, propext]
+CLOSURE ALL total=9366 local=266 axioms=[Classical.choice, Quot.sound, propext]
+CLOSURE GateLean.universality total=9356 local=256 axioms=[Classical.choice, Quot.sound, propext]
+CLOSURE GateLean.quantitative total=9215 local=248 axioms=[Classical.choice, Quot.sound, propext]
+CLOSURE GateLean.universal_positive_powers total=9357 local=257 axioms=[Classical.choice, Quot.sound, propext]
+CLOSURE GateLean.shifted_positive_powers total=9216 local=249 axioms=[Classical.choice, Quot.sound, propext]
+CLOSURE GateLean.explicit_gap total=8441 local=175 axioms=[Classical.choice, Quot.sound, propext]
+CLOSURE GateLean.full_gate total=6934 local=9 axioms=[Classical.choice, Quot.sound, propext]
+OK joint kernel replay and raw expression audit
+PASS kernel replay for all 16 local modules
