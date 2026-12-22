@@ -3,13 +3,21 @@ message: "Please cite the accompanying preprint if you use these results."
 type: software
 title: "Prescribing which powers of a polynomial have nonnegative coefficients"
 authors:
-  - name: "Tyler"
-version: "1.0.0"
+  - family-names: "Tyler"
+version: "1.0.1"
+date-released: "2026-12-22"
+repository-code: "https://github.com/shredtime/nonnegative-powers"
+keywords:
+  - numerical semigroups
+  - polynomial coefficients
+  - positivity
+  - Lean 4
 preferred-citation:
   type: unpublished
   authors:
-    - name: "Tyler"
+    - family-names: "Tyler"
   title: "Prescribing which powers of a polynomial have nonnegative coefficients"
+  url: "https://github.com/shredtime/nonnegative-powers/blob/main/paper.pdf"
   year: 2026
   month: 12
   notes: "Preprint with accompanying Lean 4 formalization."

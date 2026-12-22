@@ -1,19 +1,6 @@
 # Verification and scope
 
-## What the formal theorem says
-
-Read [the two exported statements](GateLean/SemanticAudit.lean) first. The set is a predicate on natural numbers. Zero is excluded explicitly. The polynomial is chosen once, before quantification over all exponents. Strict positivity includes every degree from zero to the degree of the power.
-
-| Paper | Lean entry point or source |
-| --- | --- |
-| Theorem 1, arbitrary cofinite additive set | `GateLean.universal_positive_powers` |
-| Theorem 1, largest gap given, including bounds and negative indices | `GateLean.shifted_positive_powers` |
-| No gaps | [`GateLean.full_gate`](GateLean/Universality.lean) |
-| Construction | [Defs](GateLean/Defs.lean), [Weights](GateLean/Weights.lean), [Degree](GateLean/Degree.lean) |
-| Binomial estimates | [Pure](GateLean/Pure.lean), [Cancel](GateLean/Cancel.lean), [Mixed](GateLean/Mixed.lean) |
-| Positive and negative coefficients | [Pass](GateLean/Pass.lean), [Gap](GateLean/Gap.lean), [Universality](GateLean/Universality.lean) |
-
-The paper reorganizes the estimates. Agreement is at the level of the construction and the theorem statements. The classification in Corollary 2 and the sharp degree-five example in Section 6 are outside the formalization.
+The [formalization guide](FORMALIZATION.md) maps Theorem 1 to its two [Lean declarations](GateLean/SemanticAudit.lean). The classification and minimum-degree argument are proved in the [paper](paper.md).
 
 ## Three checks with different purposes
 
