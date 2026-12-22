@@ -12,9 +12,9 @@ Yes, **if and only if the remaining positive exponents are closed under addition
 
 Consider the polynomial
 
-$$
+```math
 p(x)=1+2x-x^2+2x^3+x^4.
-$$
+```
 
 Its square has no negative coefficients. The negative sign returns in the cube, where $[x^6]p^3=-7$. By the fifth power every coefficient is positive.
 
@@ -26,27 +26,27 @@ Multiplying the square and fifth power in all possible combinations accounts for
 
 For a nonzero polynomial $p$, write
 
-$$
+```math
 \mathcal P(p)=\{n\ge 1 : [x^k]p(x)^n\in\mathbb R_{\ge 0}\ \text{for all } k\ge 0\}.
-$$
+```
 
 Here $n$ and $k$ are integers. Multiplication gives the necessary condition
 
-$$
+```math
 m,n\in\mathcal P(p)\quad\Longrightarrow\quad m+n\in\mathcal P(p).
-$$
+```
 
 Conversely, let $S$ be a set of positive integers closed under addition and missing only finitely many positive integers. Equivalently, adjoining zero to $S$ gives a **numerical semigroup**. There exists a monic $B\in\mathbb Z[x]$ of positive degree with $B(0)=1$ such that
 
-$$
+```math
 \mathcal P(B)=S,\qquad [x^k]B^r>0\quad(r\in S,\ 0\le k\le r\deg B).
-$$
+```
 
 If $F$ is the largest missing exponent, the construction has degree $10F(300F+1)-1$ and uses $O(F)$ bits per coefficient. For every missing positive exponent $r$, it tells us exactly where to find a negative coefficient.
 
-$$
+```math
 [x^{K_r}]B^r<0,\qquad K_r=2r+10F(150Fr+1).
-$$
+```
 
 When there are no gaps, take $B=1+x$.
 

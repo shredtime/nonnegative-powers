@@ -85,9 +85,7 @@ Give each residue $`0\le a<d`$ the weight
 
 ```math
  w_a=\begin{cases}
- 4E & a=1,\\
- E\,4^{\,2-g} & a=1+g,\quad g\in G,\\
- 1 & \text{otherwise}.
+ 4E & a=1,\\ E\,4^{\,2-g} & a=1+g,\quad g\in G,\\ 1 & \text{otherwise}.
  \end{cases}
  \qquad A(x)=\sum_{a=0}^{d-1}w_ax^a .
 ```
@@ -159,8 +157,7 @@ For $`1\le j<r`$ the choice of $`j-1`$ indices equal to one and one index $`j+1<
 ```math
 \begin{aligned}
  U^jT^{r-j}
- &\trianglelefteq (2/3)^N E^j\,2^{j-1}x^{2j} A^{r-j}P(x^d)^r\\
- &\preceq (2/3)^N E\,T^r .
+ &\trianglelefteq (2/3)^N E^j\,2^{j-1}x^{2j} A^{r-j}P(x^d)^r\\ &\preceq (2/3)^N E\,T^r .
 \end{aligned}
 ```
 
@@ -186,8 +183,7 @@ We bound the positive coefficient $`[x^{K_r}]T^r`$. Let $`H`$ be the part of $`A
 
 ```math
 \begin{aligned}
- H(1)&\le 4E+16E\sum_{g\ge2}4^{-g}=16E/3,\\
- H(2)&\le 8E+32E\sum_{g\ge2}2^{-g}=24E .
+ H(1)&\le 4E+16E\sum_{g\ge2}4^{-g}=16E/3,\\ H(2)&\le 8E+32E\sum_{g\ge2}2^{-g}=24E .
 \end{aligned}
 ```
 
