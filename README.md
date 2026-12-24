@@ -2,6 +2,8 @@
 
 **Tyler Mills** · Mathematical preprint · Theorem 1 verified in Lean 4 · v1.0.2 · Preprint dated 22 December 2026
 
+[![DOI 10.5281/zenodo.25589761](https://zenodo.org/badge/DOI/10.5281/zenodo.25589761.svg)](https://doi.org/10.5281/zenodo.25589761)
+
 Choose a finite list of exponents at which you want a negative coefficient to occur. Can **one polynomial** have a negative coefficient at exactly those powers?
 
 Yes, **if and only if the remaining positive exponents are closed under addition**. The polynomial can be monic with integer coefficients and constant term one. At every allowed power, all coefficients from the constant term to the leading term can be made strictly positive.
