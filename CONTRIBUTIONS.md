@@ -1,6 +1,6 @@
 # Research contributions and status
 
-**Tyler** directed the investigation and is the sole author responsible for the preprint.
+**Tyler Mills** directed the investigation and is the sole author responsible for the preprint.
 
 ## Acknowledgment
 

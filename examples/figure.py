@@ -14,7 +14,7 @@ pdfmetrics.registerFont(TTFont("VeraBd", str(fonts / "VeraBd.ttf")))
 pdf = Canvas(str(Path(__file__).resolve().parents[1] / "signs.pdf"),
              pagesize=(438, 108), invariant=1, initialFontName="Vera")
 pdf.setTitle("Signs of the first five powers of the quartic")
-pdf.setAuthor("Tyler")
+pdf.setAuthor("Tyler Mills")
 navy = "#153345"
 def write(x, y, s, size=8.8, color=navy, bold=False):
     pdf.setFillColor(HexColor(color))

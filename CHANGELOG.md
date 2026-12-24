@@ -1,5 +1,9 @@
 # Version history
 
+## v1.0.2 · 24 December 2026
+
+This archive gives the author's full name, Tyler Mills, in the preprint, running heads, figure metadata and citation files. It adds licensing terms and Zenodo metadata. The paper retains its original date. The mathematics, Lean files, example calculations and archived verification records are unchanged.
+
 ## v1.0.1 · 22 December 2026
 
 - Added a [browser-readable paper](paper.md) and a [guide to the formalization](FORMALIZATION.md).

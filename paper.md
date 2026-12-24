@@ -1,6 +1,6 @@
 # Prescribing which powers of a polynomial have nonnegative coefficients
 
-**Tyler** · 22 December 2026 · [PDF](paper.pdf) · [LaTeX](paper.tex) · [Lean proof guide](FORMALIZATION.md)
+**Tyler Mills** · 22 December 2026 · [PDF](paper.pdf) · [LaTeX](paper.tex) · [Lean proof guide](FORMALIZATION.md)
 
 **Abstract.** For a fixed polynomial, the positive integers $`n`$ for which its $`n`$th power has nonnegative coefficients form an additive set. We prove that every cofinite additive set of positive integers occurs in this way. The realizing polynomial is monic, has integer coefficients and constant term one, and every prescribed power has strictly positive coefficients throughout its degree range. If $`F`$ is the largest omitted exponent, the construction has degree $`O(F^2)`$ and uses $`O(F)`$ bits per coefficient. We give the location of a negative coefficient for each omitted exponent. Together with a theorem of Handelman, this yields a classification of the possible exponent sets over the real and complex numbers.
 

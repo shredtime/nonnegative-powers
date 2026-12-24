@@ -1,6 +1,6 @@
 # Prescribing which powers of a polynomial have nonnegative coefficients
 
-**Tyler** · Mathematical preprint · Theorem 1 verified in Lean 4 · v1.0.1 · 22 December 2026
+**Tyler Mills** · Mathematical preprint · Theorem 1 verified in Lean 4 · v1.0.2 · Preprint dated 22 December 2026
 
 Choose a finite list of exponents at which you want a negative coefficient to occur. Can **one polynomial** have a negative coefficient at exactly those powers?
 
@@ -112,8 +112,12 @@ I thank **Lumen**, the ChatGPT research assistant, for developing the classifica
 
 ## Research contributions and status
 
-**Tyler** directed the investigation and is the sole responsible author. OpenAI assistants contributed to the construction, proofs, Lean formalization, computations and exposition. The Lean proof covers Theorem 1. The classification and minimum-degree argument are proved in the paper. The preprint has not undergone external peer review. See [contributions and scope](CONTRIBUTIONS.md).
+**Tyler Mills** directed the investigation and is the sole responsible author. OpenAI assistants contributed to the construction, proofs, Lean formalization, computations and exposition. The Lean proof covers Theorem 1. The classification and minimum-degree argument are proved in the paper. The preprint has not undergone external peer review. See [contributions and scope](CONTRIBUTIONS.md).
 
 ## Citation
 
-Tyler, *Prescribing which powers of a polynomial have nonnegative coefficients*, 22 December 2026. [Citation metadata](CITATION.cff) · [Version history](CHANGELOG.md) · [Third-party software](THIRD-PARTY.md)
+Tyler Mills, *Prescribing which powers of a polynomial have nonnegative coefficients*, 22 December 2026. [Citation metadata](CITATION.cff) · [Version history](CHANGELOG.md) · [Third-party software](THIRD-PARTY.md)
+
+## Licenses
+
+The preprint, figures and explanatory text use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The original code uses [Apache 2.0](LICENSES/Apache-2.0.txt). See [license scope and attribution](LICENSE.md).

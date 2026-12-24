@@ -1,0 +1,21 @@
+{
+  "title": "Prescribing which powers of a polynomial have nonnegative coefficients",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Mills, Tyler"
+    }
+  ],
+  "description": "<p>Which powers of a polynomial can have a negative coefficient? The paper constructs a monic integer polynomial with constant term one for any prescribed finite set of exceptional positive exponents whose complement is closed under addition. The construction yields explicit bounds on the degree and coefficient size. The archive includes a Lean 4 proof of Theorem 1 and integer examples. The classification and minimum-degree argument appear in the paper.</p><p><a href=\"https://github.com/shredtime/nonnegative-powers/blob/v1.0.2/paper.pdf\">Read the preprint (PDF)</a>. This preprint has not undergone independent peer review. The contribution statement describes the use of AI assistance.</p><p>The paper and explanatory text are licensed under CC BY 4.0. The accompanying original code is licensed under Apache 2.0. See LICENSE.md for details.</p>",
+  "version": "1.0.2",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "numerical semigroups",
+    "polynomial coefficients",
+    "positivity",
+    "Lean 4"
+  ]
+}
